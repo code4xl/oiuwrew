@@ -1,0 +1,27 @@
+{
+    "total_time_taken": 208.83970832824707,
+    "total_sheets": 3,
+    "sheets": [
+        {
+            "sheet_id": "68ebc7b83d0b66c27bbe5517",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 35.184937715530396
+        },
+        {
+            "sheet_id": "68ebcb4b3d0b66c27bbe5523",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 136.14006423950195
+        },
+        {
+            "sheet_id": "68ebcc253d0b66c27bbe552f",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 37.50858283042908
+        }
+    ]
+}

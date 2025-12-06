@@ -1,0 +1,13 @@
+{
+    "total_time_taken": 1006.2838973999023,
+    "total_sheets": 1,
+    "sheets": [
+        {
+            "sheet_id": "68a4cbe2b39b995175c4a5b1",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 1006.2834060192108
+        }
+    ]
+}

@@ -1,0 +1,237 @@
+{
+    "total_time_taken": 20019.460079193115,
+    "total_sheets": 33,
+    "sheets": [
+        {
+            "sheet_id": "68ebd03d3d0b66c27bbe5599",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 1048.0858101844788
+        },
+        {
+            "sheet_id": "68ebd3473d0b66c27bbe55c7",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 469.47229766845703
+        },
+        {
+            "sheet_id": "68a4ea76b39b995175c4a8e0",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 839.911819934845
+        },
+        {
+            "sheet_id": "68a4dd59b39b995175c4a8aa",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 869.2355320453644
+        },
+        {
+            "sheet_id": "68a4d82ab39b995175c4a7ae",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 837.3224506378174
+        },
+        {
+            "sheet_id": "68a4dbb2b39b995175c4a82d",
+            "total_records": 31,
+            "success": 17,
+            "errors": 14,
+            "time_taken": 650.13436460495
+        },
+        {
+            "sheet_id": "68ebce3d3d0b66c27bbe5551",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 613.7892510890961
+        },
+        {
+            "sheet_id": "68ebd2a03d0b66c27bbe55bb",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 381.0198130607605
+        },
+        {
+            "sheet_id": "68a4d992b39b995175c4a7f8",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 836.4036595821381
+        },
+        {
+            "sheet_id": "68a4eba6b39b995175c4a932",
+            "total_records": 31,
+            "success": 0,
+            "errors": 31,
+            "time_taken": 36.458895444869995
+        },
+        {
+            "sheet_id": "68a4dcc7b39b995175c4a874",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 836.0942816734314
+        },
+        {
+            "sheet_id": "68ebd15a3d0b66c27bbe55b0",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 381.22622442245483
+        },
+        {
+            "sheet_id": "68b552c3b39b995175c4cb8a",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 479.43461513519287
+        },
+        {
+            "sheet_id": "68ebcc633d0b66c27bbe553a",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 37.99392795562744
+        },
+        {
+            "sheet_id": "68ebc7b83d0b66c27bbe5517",
+            "total_records": 31,
+            "success": 5,
+            "errors": 26,
+            "time_taken": 36.445451498031616
+        },
+        {
+            "sheet_id": "68ebcb4b3d0b66c27bbe5523",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 133.83604192733765
+        },
+        {
+            "sheet_id": "68a445524d2be89257b0468d",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 1863.3677191734314
+        },
+        {
+            "sheet_id": "68a445ba4d2be89257b046b5",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 1802.0307381153107
+        },
+        {
+            "sheet_id": "68a459b73673ec2f13f7f98f",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 1765.3710844516754
+        },
+        {
+            "sheet_id": "68ebcc253d0b66c27bbe552f",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 37.17062306404114
+        },
+        {
+            "sheet_id": "68a84f13b39b995175c4b7cb",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 485.392525434494
+        },
+        {
+            "sheet_id": "68ebd0be3d0b66c27bbe55a5",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 961.4153962135315
+        },
+        {
+            "sheet_id": "68a58c38b39b995175c4b362",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 735.4342432022095
+        },
+        {
+            "sheet_id": "68a58c9bb39b995175c4b38a",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 133.83381247520447
+        },
+        {
+            "sheet_id": "68a85340b39b995175c4b8c1",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 451.3779208660126
+        },
+        {
+            "sheet_id": "68ebcdcf3d0b66c27bbe5545",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 612.4509696960449
+        },
+        {
+            "sheet_id": "68ebee733d0b66c27bbe5627",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 680.3509237766266
+        },
+        {
+            "sheet_id": "68ebef1c3d0b66c27bbe5633",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 706.6240327358246
+        },
+        {
+            "sheet_id": "68ebc5a43d0b66c27bbe550c",
+            "total_records": 31,
+            "success": 0,
+            "errors": 31,
+            "time_taken": 35.86803340911865
+        },
+        {
+            "sheet_id": "68ebcf803d0b66c27bbe557e",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 63.90584135055542
+        },
+        {
+            "sheet_id": "68ebd48b3d0b66c27bbe55dd",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 173.45449090003967
+        },
+        {
+            "sheet_id": "68a4c226b39b995175c4a354",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 550.1933035850525
+        },
+        {
+            "sheet_id": "68a4c465b39b995175c4a409",
+            "total_records": 31,
+            "success": 31,
+            "errors": 0,
+            "time_taken": 474.3138632774353
+        }
+    ]
+}
